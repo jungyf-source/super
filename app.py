@@ -41,6 +41,10 @@ if auth_status is None:
 # ── 載入資料 ──────────────────────────────────────────
 @st.cache_data
 def load_data():
+    import os
+    if not os.path.exists("supermarket_sales.csv"):
+        st.error("找不到 supermarket_sales.csv，請將資料檔放在同一目錄下再重新執行。")
+        st.stop()
     df = pd.read_csv("supermarket_sales.csv")
     df["Date"] = pd.to_datetime(df["Date"])
     return df

@@ -1,6 +1,9 @@
 # 帳號設定（含 hash 密碼，不推上 git）
 config.yaml
 
+# 公司銷售資料（不推上公開 repo）
+supermarket_sales.csv
+
 # Python
 __pycache__/
 *.pyc
