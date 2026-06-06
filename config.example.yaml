@@ -1,0 +1,18 @@
+# 複製此檔案為 config.yaml，並填入你自己的帳號設定
+# 密碼需用 bcrypt hash，執行以下指令產生：
+#   python -c "import bcrypt; print(bcrypt.hashpw(b'你的密碼', bcrypt.gensalt()).decode())"
+
+credentials:
+  usernames:
+    admin:
+      email: admin@company.com
+      name: 管理員
+      password: "<在此貼上 bcrypt hash>"
+    user1:
+      email: user1@company.com
+      name: 分析師
+      password: "<在此貼上 bcrypt hash>"
+cookie:
+  expiry_days: 1
+  key: 請換成一個隨機字串
+  name: dashboard_cookie

@@ -1,0 +1,11 @@
+# 帳號設定（含 hash 密碼，不推上 git）
+config.yaml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Streamlit 快取
+.streamlit/
